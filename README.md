@@ -35,51 +35,49 @@ Desarrollador **Backend** desde Barranquilla, Colombia 🇨🇴. Trabajo princip
 
 <table width="100%">
   <tr>
-    <td width="160" valign="middle">
-      <img src="https://img.shields.io/badge/LENGUAJES-6E40C9?style=flat-square"/>
+    <td width="50%" valign="top">
+      <h3 align="center">Firmeza API</h3>
+      <p align="center">Backend Web API para venta de materiales de construcción y alquiler de vehículos y maquinaria. Desarrollado con C#/.NET 10 y Clean Architecture; incluye gestión de inventario, ventas, reservas y autenticación.</p>
+      <p align="center">
+        <a href="https://github.com/Esthercita-Factory/artyomalvarez-Firmeza.API">
+          <img src="https://img.shields.io/badge/Ver%20repo-181717?style=for-the-badge&logo=github&logoColor=white" />
+        </a>
+      </p>
     </td>
-    <td valign="middle">
-      <img src="https://skillicons.dev/icons?i=cs,ts,js,python,html,css"/>
-    </td>
-  </tr>
-  <tr>
-    <td width="160" valign="middle">
-      <img src="https://img.shields.io/badge/FRONTEND-06B6D4?style=flat-square"/>
-    </td>
-    <td valign="middle">
-      <img src="https://skillicons.dev/icons?i=angular,tailwindcss,bootstrap"/>
-    </td>
-  </tr>
-  <tr>
-    <td width="160" valign="middle">
-      <img src="https://img.shields.io/badge/BACKEND-2F9E44?style=flat-square"/>
-    </td>
-    <td valign="middle">
-      <img src="https://skillicons.dev/icons?i=dotnet,fastapi,nodejs,express"/>
-    </td>
-  </tr>
-  <tr>
-    <td width="160" valign="middle">
-      <img src="https://img.shields.io/badge/DATOS-E8590C?style=flat-square"/>
-    </td>
-    <td valign="middle">
-      <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,supabase"/>
+    <td width="50%" valign="top">
+      <h3 align="center">Altea</h3>
+      <p align="center">Plataforma web que conecta estudiantes/coders con reclutadores mediante perfiles verificados por instructores. Proyecto integrador colaborativo con backend Node.js/Express y frontend JavaScript.</p>
+      <p align="center">
+        <a href="https://github.com/Altea-project/Proyecto-Integrador-RIWI">
+          <img src="https://img.shields.io/badge/Ver%20repo-181717?style=for-the-badge&logo=github&logoColor=white" />
+        </a>
+        <a href="https://proyecto-integrador-riwi.vercel.app/">
+          <img src="https://img.shields.io/badge/Demo-6E40C9?style=for-the-badge&logo=vercel&logoColor=white" />
+        </a>
+      </p>
     </td>
   </tr>
   <tr>
-    <td width="160" valign="middle">
-      <img src="https://img.shields.io/badge/HERRAMIENTAS-495057?style=flat-square"/>
+    <td width="50%" valign="top">
+      <h3 align="center">File Sentinel API</h3>
+      <p align="center">API REST asíncrona de diagnóstico y seguridad de archivos en FastAPI y PostgreSQL. Incluye SHA-256 en streaming, validación por magic bytes, blocklist, rate limiting, auth por API Key, Docker endurecido y pipeline DevSecOps.</p>
+      <p align="center">
+        <a href="https://github.com/artyomalvarez/file-sentinel-api">
+          <img src="https://img.shields.io/badge/Ver%20repo-181717?style=for-the-badge&logo=github&logoColor=white" />
+        </a>
+        <a href="https://file-sentinel-api.onrender.com/docs">
+          <img src="https://img.shields.io/badge/Demo-46E3B7?style=for-the-badge&logo=render&logoColor=181717" />
+        </a>
+      </p>
     </td>
-    <td valign="middle">
-      <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,linux,docker"/>
-    </td>
-  </tr>
-  <tr>
-    <td width="160" valign="middle">
-      <img src="https://img.shields.io/badge/EXPLORANDO-1C7ED6?style=flat-square"/>
-    </td>
-    <td valign="middle">
-      <img src="https://skillicons.dev/icons?i=azure,java,kotlin,dart"/>
+    <td width="50%" valign="top">
+      <h3 align="center">Veterinary Clinic System</h3>
+      <p align="center">Aplicación de consola en C#/.NET para gestión de pacientes, mascotas y consultas. Incluye POO, interfaces, LINQ, logging, programación asíncrona y pruebas unitarias con xUnit.</p>
+      <p align="center">
+        <a href="https://github.com/Esthercita-Factory/artyomalvarez-VeterinaryClinicSystem">
+          <img src="https://img.shields.io/badge/Ver%20repo-181717?style=for-the-badge&logo=github&logoColor=white" />
+        </a>
+      </p>
     </td>
   </tr>
 </table>
