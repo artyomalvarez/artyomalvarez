@@ -35,6 +35,8 @@ Desarrollador **Backend** desde Barranquilla, Colombia 🇨🇴. Trabajo princip
 
 <div align="center">
 
+<div align="center">
+
 <table width="100%">
   <tr>
     <td width="200" align="center" valign="middle">
@@ -70,15 +72,7 @@ Desarrollador **Backend** desde Barranquilla, Colombia 🇨🇴. Trabajo princip
   </tr>
   <tr>
     <td width="200" align="center" valign="middle">
-      <img src="https://img.shields.io/badge/HERRAMIENTAS-495057?style=flat-square"/>
-    </td>
-    <td align="center" valign="middle">
-      <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,linux,docker"/>
-    </td>
-  </tr>
-  <tr>
-    <td width="200" align="center" valign="middle">
-      <img src="https://img.shields.io/badge/CLOUD-0078D4?style=flat-square"/>
+      <img src="https://img.shields.io/badge/CLOUD-D6336C?style=flat-square"/>
     </td>
     <td align="center" valign="middle">
       <img src="https://skillicons.dev/icons?i=azure,vercel"/>
@@ -86,13 +80,15 @@ Desarrollador **Backend** desde Barranquilla, Colombia 🇨🇴. Trabajo princip
   </tr>
   <tr>
     <td width="200" align="center" valign="middle">
-      <img src="https://img.shields.io/badge/EXPLORANDO-1C7ED6?style=flat-square"/>
+      <img src="https://img.shields.io/badge/HERRAMIENTAS-495057?style=flat-square"/>
     </td>
     <td align="center" valign="middle">
-      <img src="https://skillicons.dev/icons?i=java,kotlin,dart,flutter"/>
+      <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,linux,docker"/>
     </td>
   </tr>
 </table>
+
+</div>
 
 </div>
 
