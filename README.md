@@ -33,56 +33,52 @@ Desarrollador **Backend** desde Barranquilla, Colombia 🇨🇴. Trabajo princip
 
 <br>
 
-<div align="center">
-
-<div align="center">
-
 <table width="100%">
   <tr>
-    <td width="200" align="center" valign="middle">
+    <td width="160" valign="middle">
       <img src="https://img.shields.io/badge/LENGUAJES-6E40C9?style=flat-square"/>
     </td>
-    <td align="center" valign="middle">
+    <td valign="middle">
       <img src="https://skillicons.dev/icons?i=cs,ts,js,python,html,css"/>
     </td>
   </tr>
   <tr>
-    <td width="200" align="center" valign="middle">
+    <td width="160" valign="middle">
       <img src="https://img.shields.io/badge/FRONTEND-06B6D4?style=flat-square"/>
     </td>
-    <td align="center" valign="middle">
+    <td valign="middle">
       <img src="https://skillicons.dev/icons?i=angular,tailwindcss,bootstrap"/>
     </td>
   </tr>
   <tr>
-    <td width="200" align="center" valign="middle">
+    <td width="160" valign="middle">
       <img src="https://img.shields.io/badge/BACKEND-2F9E44?style=flat-square"/>
     </td>
-    <td align="center" valign="middle">
+    <td valign="middle">
       <img src="https://skillicons.dev/icons?i=dotnet,fastapi,nodejs,express"/>
     </td>
   </tr>
   <tr>
-    <td width="200" align="center" valign="middle">
+    <td width="160" valign="middle">
       <img src="https://img.shields.io/badge/DATOS-E8590C?style=flat-square"/>
     </td>
-    <td align="center" valign="middle">
+    <td valign="middle">
       <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,supabase"/>
     </td>
   </tr>
   <tr>
-    <td width="200" align="center" valign="middle">
+    <td width="160" valign="middle">
       <img src="https://img.shields.io/badge/CLOUD-D6336C?style=flat-square"/>
     </td>
-    <td align="center" valign="middle">
+    <td valign="middle">
       <img src="https://skillicons.dev/icons?i=azure,vercel"/>
     </td>
   </tr>
   <tr>
-    <td width="200" align="center" valign="middle">
+    <td width="160" valign="middle">
       <img src="https://img.shields.io/badge/HERRAMIENTAS-495057?style=flat-square"/>
     </td>
-    <td align="center" valign="middle">
+    <td valign="middle">
       <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,linux,docker"/>
     </td>
   </tr>
