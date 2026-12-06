@@ -33,56 +33,68 @@ Desarrollador **Backend** desde Barranquilla, Colombia 🇨🇴. Trabajo princip
 
 <br>
 
+<div align="center">
+
 <table width="100%">
   <tr>
-    <td width="160" valign="middle">
+    <td width="200" align="center" valign="middle">
       <img src="https://img.shields.io/badge/LENGUAJES-6E40C9?style=flat-square"/>
     </td>
-    <td valign="middle">
+    <td align="center" valign="middle">
       <img src="https://skillicons.dev/icons?i=cs,ts,js,python,html,css"/>
     </td>
   </tr>
   <tr>
-    <td width="160" valign="middle">
+    <td width="200" align="center" valign="middle">
       <img src="https://img.shields.io/badge/FRONTEND-06B6D4?style=flat-square"/>
     </td>
-    <td valign="middle">
+    <td align="center" valign="middle">
       <img src="https://skillicons.dev/icons?i=angular,tailwindcss,bootstrap"/>
     </td>
   </tr>
   <tr>
-    <td width="160" valign="middle">
+    <td width="200" align="center" valign="middle">
       <img src="https://img.shields.io/badge/BACKEND-2F9E44?style=flat-square"/>
     </td>
-    <td valign="middle">
+    <td align="center" valign="middle">
       <img src="https://skillicons.dev/icons?i=dotnet,fastapi,nodejs,express"/>
     </td>
   </tr>
   <tr>
-    <td width="160" valign="middle">
+    <td width="200" align="center" valign="middle">
       <img src="https://img.shields.io/badge/DATOS-E8590C?style=flat-square"/>
     </td>
-    <td valign="middle">
-      <img src="https://skillicons.dev/icons?i=postgres,mysql,supabase"/>
+    <td align="center" valign="middle">
+      <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,supabase"/>
     </td>
   </tr>
   <tr>
-    <td width="160" valign="middle">
+    <td width="200" align="center" valign="middle">
       <img src="https://img.shields.io/badge/HERRAMIENTAS-495057?style=flat-square"/>
     </td>
-    <td valign="middle">
+    <td align="center" valign="middle">
       <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,linux,docker"/>
     </td>
   </tr>
   <tr>
-    <td width="160" valign="middle">
+    <td width="200" align="center" valign="middle">
       <img src="https://img.shields.io/badge/CLOUD-0078D4?style=flat-square"/>
     </td>
-    <td valign="middle">
+    <td align="center" valign="middle">
       <img src="https://skillicons.dev/icons?i=azure,vercel"/>
     </td>
   </tr>
+  <tr>
+    <td width="200" align="center" valign="middle">
+      <img src="https://img.shields.io/badge/EXPLORANDO-1C7ED6?style=flat-square"/>
+    </td>
+    <td align="center" valign="middle">
+      <img src="https://skillicons.dev/icons?i=java,kotlin,dart,flutter"/>
+    </td>
+  </tr>
 </table>
+
+</div>
 
 <br>
 
