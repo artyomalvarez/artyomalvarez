@@ -63,7 +63,7 @@ Desarrollador **Backend** desde Barranquilla, Colombia 🇨🇴. Trabajo princip
       <img src="https://img.shields.io/badge/DATOS-E8590C?style=flat-square"/>
     </td>
     <td valign="middle">
-      <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,supabase"/>
+      <img src="https://skillicons.dev/icons?i=mysql,mongodb,supabase"/>
     </td>
   </tr>
   <tr>
@@ -71,7 +71,7 @@ Desarrollador **Backend** desde Barranquilla, Colombia 🇨🇴. Trabajo princip
       <img src="https://img.shields.io/badge/CLOUD-D6336C?style=flat-square"/>
     </td>
     <td valign="middle">
-      <img src="https://skillicons.dev/icons?i=azure,vercel"/>
+      <img src="https://skillicons.dev/icons?i=azure"/>
     </td>
   </tr>
   <tr>
@@ -79,7 +79,7 @@ Desarrollador **Backend** desde Barranquilla, Colombia 🇨🇴. Trabajo princip
       <img src="https://img.shields.io/badge/HERRAMIENTAS-495057?style=flat-square"/>
     </td>
     <td valign="middle">
-      <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,linux,docker"/>
+      <img src="https://skillicons.dev/icons?i=git,github,postman,linux,docker"/>
     </td>
   </tr>
 </table>
