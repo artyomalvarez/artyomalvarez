@@ -33,13 +33,13 @@ Desarrollador **Backend** desde Barranquilla, Colombia 🇨🇴. Trabajo princip
 
 <br>
 
-<table width="100%">
+<table align="center">
   <tr>
     <td width="160" valign="middle">
       <img src="https://img.shields.io/badge/LENGUAJES-6E40C9?style=flat-square"/>
     </td>
     <td valign="middle">
-      <img src="https://skillicons.dev/icons?i=cs,ts,js,python,php,html,css"/>
+      <img src="https://skillicons.dev/icons?i=cs,ts,js,python,php,kotlin,html,css"/>
     </td>
   </tr>
   <tr>
@@ -47,7 +47,7 @@ Desarrollador **Backend** desde Barranquilla, Colombia 🇨🇴. Trabajo princip
       <img src="https://img.shields.io/badge/FRONTEND-06B6D4?style=flat-square"/>
     </td>
     <td valign="middle">
-      <img src="https://skillicons.dev/icons?i=angular,tailwindcss,bootstrap"/>
+      <img src="https://skillicons.dev/icons?i=react,angular,tailwindcss,bootstrap"/>
     </td>
   </tr>
   <tr>
