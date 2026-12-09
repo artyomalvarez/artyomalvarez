@@ -55,7 +55,7 @@ Desarrollador **Backend** desde Barranquilla, Colombia 🇨🇴. Trabajo princip
       <img src="https://img.shields.io/badge/BACKEND-2F9E44?style=flat-square"/>
     </td>
     <td valign="middle">
-      <img src="https://skillicons.dev/icons?i=dotnet,fastapi,nodejs,express,laravel"/>
+      <img src="https://skillicons.dev/icons?i=dotnet,fastapi,nodejs,laravel"/>
     </td>
   </tr>
   <tr>
