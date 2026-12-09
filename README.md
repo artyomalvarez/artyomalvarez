@@ -63,7 +63,7 @@ Desarrollador **Backend** desde Barranquilla, Colombia 🇨🇴. Trabajo princip
       <img src="https://img.shields.io/badge/DATOS-E8590C?style=flat-square"/>
     </td>
     <td valign="middle">
-      <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,supabase"/>
+      <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb"/>
     </td>
   </tr>
   <tr>
