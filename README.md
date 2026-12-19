@@ -170,71 +170,85 @@ Construyendo fundamentos en **Application Security (AppSec)** con enfoque en el 
 
 <br>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=60&section=header&text=Proyectos&fontSize=26&fontColor=ffffff&fontAlignY=65" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=60&section=header&text=Proyectos%20destacados&fontSize=26&fontColor=ffffff&fontAlignY=65" width="100%"/>
 
 <br>
 
 <table width="100%">
   <tr>
-    <td width="50%" valign="top">
-      <img src="https://placehold.co/600x320/0d1117/A78BFA?text=Altea" width="100%" alt="Altea"/>
-      <h3 align="center">Altea</h3>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Proyecto%20en%20equipo-1C7ED6?style=flat-square"/>
+    <td valign="top">
+      <img src="https://img.shields.io/badge/01-DESTACADO-30363D?style=flat-square"/>
+      <h3>File Sentinel API</h3>
+      <p><b>API de diagnóstico y seguridad de archivos</b></p>
+      <p>API REST asíncrona en FastAPI y PostgreSQL para analizar archivos de forma segura. Pensada con seguridad desde el diseño y un pipeline DevSecOps.</p>
+      <p><b>Características técnicas:</b></p>
+      <ul>
+        <li>Hash SHA-256 en streaming y validación por magic bytes.</li>
+        <li>Blocklist y rate limiting para proteger la API.</li>
+        <li>Autenticación por API Key.</li>
+        <li>Docker endurecido y pipeline DevSecOps.</li>
+      </ul>
+      <p>
+        <img src="https://skillicons.dev/icons?i=python,fastapi,postgres,docker,githubactions"/>
       </p>
-      <p align="center">Plataforma web que conecta estudiantes/coders con reclutadores mediante perfiles verificados por instructores. Proyecto integrador colaborativo con backend Node.js/Express y frontend JavaScript.</p>
-      <p align="center"><sub><b>Mi aporte:</b> escribe aquí qué hiciste.</sub></p>
-      <p align="center">
-        <a href="https://github.com/Altea-project/Proyecto-Integrador-RIWI">
-          <img src="https://img.shields.io/badge/Ver%20repo-181717?style=for-the-badge&logo=github&logoColor=white" />
-        </a>
-        <a href="https://proyecto-integrador-riwi.vercel.app/">
-          <img src="https://img.shields.io/badge/Demo-6E40C9?style=for-the-badge&logo=vercel&logoColor=white" />
-        </a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <img src="https://placehold.co/600x320/0d1117/46E3B7?text=File+Sentinel+API" width="100%" alt="File Sentinel API"/>
-      <h3 align="center">File Sentinel API</h3>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Proyecto%20personal-2F9E44?style=flat-square"/>
-      </p>
-      <p align="center">API REST asíncrona de diagnóstico y seguridad de archivos en FastAPI y PostgreSQL. Incluye SHA-256 en streaming, validación por magic bytes, blocklist, rate limiting, auth por API Key, Docker endurecido y pipeline DevSecOps.</p>
-      <p align="center">
-        <a href="https://github.com/artyomalvarez/file-sentinel-api">
-          <img src="https://img.shields.io/badge/Ver%20repo-181717?style=for-the-badge&logo=github&logoColor=white" />
-        </a>
+      <p>
         <a href="https://file-sentinel-api.onrender.com/docs">
-          <img src="https://img.shields.io/badge/Demo-46E3B7?style=for-the-badge&logo=render&logoColor=181717" />
+          <img src="https://img.shields.io/badge/VER%20DEMOSTRACI%C3%93N-FFFFFF?style=flat-square&logo=render&logoColor=black"/>
+        </a>
+        <a href="https://github.com/artyomalvarez/file-sentinel-api">
+          <img src="https://img.shields.io/badge/C%C3%93DIGO%20FUENTE-0D1117?style=flat-square&logo=github&logoColor=white"/>
         </a>
       </p>
     </td>
   </tr>
+</table>
+
+<table width="100%">
   <tr>
-    <td width="50%" valign="top">
-      <img src="https://placehold.co/600x320/0d1117/06B6D4?text=AtmosAlert" width="100%" alt="AtmosAlert"/>
-      <h3 align="center">AtmosAlert</h3>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Proyecto%20en%20equipo-1C7ED6?style=flat-square"/>
+    <td width="33%" valign="top">
+      <sub><b>02 / EN EQUIPO</b></sub>
+      <h3>Altea</h3>
+      <p><b>Plataforma que conecta coders con reclutadores</b></p>
+      <p>Perfiles verificados por instructores. Proyecto integrador colaborativo con backend Node.js/Express y frontend JavaScript.</p>
+      <p><sub><b>Mi aporte:</b> escribe aquí qué hiciste.</sub></p>
+      <p>
+        <img src="https://skillicons.dev/icons?i=nodejs,express,js,html,css"/>
       </p>
-      <p align="center">Aplicación del clima con alertas, desarrollada en C#/.NET. Consume una API externa para mostrar condiciones actuales y pronóstico por ciudad.</p>
-      <p align="center"><sub><b>Mi aporte:</b> escribe aquí qué hiciste.</sub></p>
-      <p align="center">
-        <a href="https://github.com/ivandev23/AtmosAlert">
-          <img src="https://img.shields.io/badge/Ver%20repo-181717?style=for-the-badge&logo=github&logoColor=white" />
+      <p>
+        <a href="https://proyecto-integrador-riwi.vercel.app/">
+          <img src="https://img.shields.io/badge/DEMO-FFFFFF?style=flat-square&logo=vercel&logoColor=black"/>
+        </a>
+        <a href="https://github.com/Altea-project/Proyecto-Integrador-RIWI">
+          <img src="https://img.shields.io/badge/C%C3%93DIGO%20FUENTE-0D1117?style=flat-square&logo=github&logoColor=white"/>
         </a>
       </p>
     </td>
-    <td width="50%" valign="top">
-      <img src="https://placehold.co/600x320/0d1117/E8590C?text=Firmeza+API" width="100%" alt="Firmeza API"/>
-      <h3 align="center">Firmeza API</h3>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Proyecto%20personal-2F9E44?style=flat-square"/>
+    <td width="33%" valign="top">
+      <sub><b>03 / EN EQUIPO</b></sub>
+      <h3>AtmosAlert</h3>
+      <p><b>Aplicación del clima con alertas</b></p>
+      <p>Desarrollada en C#/.NET. Consume una API externa para mostrar condiciones actuales y pronóstico por ciudad.</p>
+      <p><sub><b>Mi aporte:</b> escribe aquí qué hiciste.</sub></p>
+      <p>
+        <img src="https://skillicons.dev/icons?i=cs,dotnet"/>
       </p>
-      <p align="center">Backend Web API para venta de materiales de construcción y alquiler de vehículos y maquinaria. Desarrollado con C#/.NET 10 y Clean Architecture; incluye gestión de inventario, ventas, reservas y autenticación.</p>
-      <p align="center">
+      <p>
+        <a href="https://github.com/ivandev23/AtmosAlert">
+          <img src="https://img.shields.io/badge/C%C3%93DIGO%20FUENTE-0D1117?style=flat-square&logo=github&logoColor=white"/>
+        </a>
+      </p>
+    </td>
+    <td width="33%" valign="top">
+      <sub><b>04 / PERSONAL</b></sub>
+      <h3>Firmeza API</h3>
+      <p><b>Backend para ventas y alquileres</b></p>
+      <p>Web API para venta de materiales de construcción y alquiler de vehículos y maquinaria. C#/.NET 10 con Clean Architecture: inventario, ventas, reservas y autenticación.</p>
+      <p>
+        <img src="https://skillicons.dev/icons?i=cs,dotnet"/>
+      </p>
+      <p>
         <a href="https://github.com/Esthercita-Factory/artyomalvarez-Firmeza.API">
-          <img src="https://img.shields.io/badge/Ver%20repo-181717?style=for-the-badge&logo=github&logoColor=white" />
+          <img src="https://img.shields.io/badge/C%C3%93DIGO%20FUENTE-0D1117?style=flat-square&logo=github&logoColor=white"/>
         </a>
       </p>
     </td>
