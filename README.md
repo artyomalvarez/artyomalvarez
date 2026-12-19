@@ -86,13 +86,13 @@ Desarrollador **Backend** desde Barranquilla, Colombia 🇨🇴. Trabajo princip
     </td>
   </tr>
   <tr>
-    <td width="160" valign="middle">
-      <img src="https://img.shields.io/badge/EXPLORANDO-1C7ED6?style=flat-square"/>
-    </td>
-    <td valign="middle">
-      <img src="https://skillicons.dev/icons?i=go,kotlin,dart"/>
-    </td>
-  </tr>
+  <td width="160" valign="middle">
+    <img src="https://img.shields.io/badge/EXPLORANDO-1C7ED6?style=flat-square"/>
+  </td>
+  <td valign="middle">
+    <img src="https://skillicons.dev/icons?i=go,php,laravel,kotlin,dart"/>
+  </td>
+</tr>
 </table>
 
 <br>
