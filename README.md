@@ -20,11 +20,14 @@
 
 <br>
 
+> *Primero las bases, después las herramientas: código limpio, seguridad desde el diseño y buenas prácticas antes que una lista larga de tecnologías.*
+
 Desarrollador **Backend** desde Barranquilla, Colombia 🇨🇴. Trabajo principalmente con **C# y .NET**, construyendo aplicaciones de consola y APIs REST con lógica de negocio, persistencia y separación de responsabilidades.
 
 - 🎓 Estudio en **RIWI**, en una ruta de aprendizaje enfocada en C# y ASP.NET. Próximamente iniciaré Ingeniería de Software.
 - 🔐 Me interesa la **seguridad de aplicaciones (AppSec)** y aplicar buenas prácticas de seguridad desde el diseño del backend.
 - 👨‍🍳 También soy chef: llevo al desarrollo de software la disciplina, el método y la atención a los fundamentos.
+- 🤝 Trabajo en equipo con Git: ramas, pull requests y revisión de código en proyectos colaborativos.
 - 🔎 Busco oportunidades **Junior** o espacios de aprendizaje donde contribuir con proyectos reales y seguir creciendo.
 
 <br>
@@ -39,7 +42,7 @@ Desarrollador **Backend** desde Barranquilla, Colombia 🇨🇴. Trabajo princip
       <img src="https://img.shields.io/badge/LENGUAJES-6E40C9?style=flat-square"/>
     </td>
     <td valign="middle">
-      <img src="https://skillicons.dev/icons?i=cs,ts,js,python,php,html,css"/>
+      <img src="https://skillicons.dev/icons?i=cs,ts,js,python,html,css"/>
     </td>
   </tr>
   <tr>
@@ -55,7 +58,7 @@ Desarrollador **Backend** desde Barranquilla, Colombia 🇨🇴. Trabajo princip
       <img src="https://img.shields.io/badge/BACKEND-2F9E44?style=flat-square"/>
     </td>
     <td valign="middle">
-      <img src="https://skillicons.dev/icons?i=dotnet,fastapi,nodejs,laravel"/>
+      <img src="https://skillicons.dev/icons?i=dotnet,fastapi,nodejs"/>
     </td>
   </tr>
   <tr>
@@ -82,11 +85,15 @@ Desarrollador **Backend** desde Barranquilla, Colombia 🇨🇴. Trabajo princip
       <img src="https://skillicons.dev/icons?i=git,github,postman,linux,docker"/>
     </td>
   </tr>
+  <tr>
+    <td width="160" valign="middle">
+      <img src="https://img.shields.io/badge/EXPLORANDO-1C7ED6?style=flat-square"/>
+    </td>
+    <td valign="middle">
+      <img src="https://skillicons.dev/icons?i=go,kotlin,dart"/>
+    </td>
+  </tr>
 </table>
-
-</div>
-
-</div>
 
 <br>
 
@@ -170,17 +177,13 @@ Construyendo fundamentos en **Application Security (AppSec)** con enfoque en el 
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <h3 align="center">Firmeza API</h3>
-      <p align="center">Backend Web API para venta de materiales de construcción y alquiler de vehículos y maquinaria. Desarrollado con C#/.NET 10 y Clean Architecture; incluye gestión de inventario, ventas, reservas y autenticación.</p>
-      <p align="center">
-        <a href="https://github.com/Esthercita-Factory/artyomalvarez-Firmeza.API">
-          <img src="https://img.shields.io/badge/Ver%20repo-181717?style=for-the-badge&logo=github&logoColor=white" />
-        </a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
+      <img src="https://placehold.co/600x320/0d1117/A78BFA?text=Altea" width="100%" alt="Altea"/>
       <h3 align="center">Altea</h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Proyecto%20en%20equipo-1C7ED6?style=flat-square"/>
+      </p>
       <p align="center">Plataforma web que conecta estudiantes/coders con reclutadores mediante perfiles verificados por instructores. Proyecto integrador colaborativo con backend Node.js/Express y frontend JavaScript.</p>
+      <p align="center"><sub><b>Mi aporte:</b> escribe aquí qué hiciste.</sub></p>
       <p align="center">
         <a href="https://github.com/Altea-project/Proyecto-Integrador-RIWI">
           <img src="https://img.shields.io/badge/Ver%20repo-181717?style=for-the-badge&logo=github&logoColor=white" />
@@ -190,10 +193,12 @@ Construyendo fundamentos en **Application Security (AppSec)** con enfoque en el 
         </a>
       </p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
+      <img src="https://placehold.co/600x320/0d1117/46E3B7?text=File+Sentinel+API" width="100%" alt="File Sentinel API"/>
       <h3 align="center">File Sentinel API</h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Proyecto%20personal-2F9E44?style=flat-square"/>
+      </p>
       <p align="center">API REST asíncrona de diagnóstico y seguridad de archivos en FastAPI y PostgreSQL. Incluye SHA-256 en streaming, validación por magic bytes, blocklist, rate limiting, auth por API Key, Docker endurecido y pipeline DevSecOps.</p>
       <p align="center">
         <a href="https://github.com/artyomalvarez/file-sentinel-api">
@@ -204,11 +209,31 @@ Construyendo fundamentos en **Application Security (AppSec)** con enfoque en el 
         </a>
       </p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
-      <h3 align="center">Veterinary Clinic System</h3>
-      <p align="center">Aplicación de consola en C#/.NET para gestión de pacientes, mascotas y consultas. Incluye POO, interfaces, LINQ, logging, programación asíncrona y pruebas unitarias con xUnit.</p>
+      <img src="https://placehold.co/600x320/0d1117/06B6D4?text=AtmosAlert" width="100%" alt="AtmosAlert"/>
+      <h3 align="center">AtmosAlert</h3>
       <p align="center">
-        <a href="https://github.com/Esthercita-Factory/artyomalvarez-VeterinaryClinicSystem">
+        <img src="https://img.shields.io/badge/Proyecto%20en%20equipo-1C7ED6?style=flat-square"/>
+      </p>
+      <p align="center">Aplicación del clima con alertas, desarrollada en C#/.NET. Consume una API externa para mostrar condiciones actuales y pronóstico por ciudad.</p>
+      <p align="center"><sub><b>Mi aporte:</b> escribe aquí qué hiciste.</sub></p>
+      <p align="center">
+        <a href="https://github.com/ivandev23/AtmosAlert">
+          <img src="https://img.shields.io/badge/Ver%20repo-181717?style=for-the-badge&logo=github&logoColor=white" />
+        </a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://placehold.co/600x320/0d1117/E8590C?text=Firmeza+API" width="100%" alt="Firmeza API"/>
+      <h3 align="center">Firmeza API</h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Proyecto%20personal-2F9E44?style=flat-square"/>
+      </p>
+      <p align="center">Backend Web API para venta de materiales de construcción y alquiler de vehículos y maquinaria. Desarrollado con C#/.NET 10 y Clean Architecture; incluye gestión de inventario, ventas, reservas y autenticación.</p>
+      <p align="center">
+        <a href="https://github.com/Esthercita-Factory/artyomalvarez-Firmeza.API">
           <img src="https://img.shields.io/badge/Ver%20repo-181717?style=for-the-badge&logo=github&logoColor=white" />
         </a>
       </p>
